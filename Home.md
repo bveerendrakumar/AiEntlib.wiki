@@ -1,6 +1,6 @@
 Welcome to the EntLib adapter for appinsights
 
-EntLib adapter for app insights has been released as pre release version with AI Core SDK 0.12.0 Pre version. Teams can download the latest version from Nuget. Since the release is a pre release version please report the bugs if you see any.
+EntLib adapter for app insights has been released as pre release version with AI Core SDK 0.13.0 Pre version. Teams can download the latest version from Nuget. Since the release is a pre release version please report the bugs if you see any.
 
 The adapter works for new version of app insights (Azure new portal) and also visual studio version of it. If you see any issues with visual studio version try adding component id attribute to app insights listener. Component Id is the identifier of your component in app insights visual studio portal
 

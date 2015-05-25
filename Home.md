@@ -4,7 +4,7 @@ EntLib adapter for app insights has been released as pre release version with AI
 
 The adapter works for new version of app insights (Azure new portal) and also visual studio version of it. If you see any issues with visual studio version try adding component id attribute to app insights listener. Component Id is the identifier of your component in app insights visual studio portal
 
-Example: `<add name="AppInsights TraceListener" type="Microsoft.ApplicationInsights.EntlibTraceListener.FormattedAppInsightsTraceListener, Microsoft.ApplicationInsights.EntlibTraceListener" listenerDataType="Microsoft.ApplicationInsights.EntlibTraceListener.Configuration.FormattedAppInsightsTraceListenerData, Microsoft.ApplicationInsights.EntlibTraceListener" componentId="<guid>"  filter="All" />`
+Example: `<add name="AppInsights TraceListener" type="Microsoft.ApplicationInsights.EntlibTraceListener.FormattedAppInsightsTraceListener, Microsoft.ApplicationInsights.EntlibTraceListener" listenerDataType="Microsoft.ApplicationInsights.EntlibTraceListener.Configuration.FormattedAppInsightsTraceListenerData, Microsoft.ApplicationInsights.EntlibTraceListener" filter="All" />`
 
 This pre release version of adapter will work with both enterprise library logging 5.0 and 6.0. Min supported .NET version is 4.0. Here are the possible combinations of usage.
 
